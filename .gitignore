@@ -1,0 +1,30 @@
+# Build artifacts
+bin/
+build/
+dist/
+out/
+
+# Go modules
+vendor/
+
+# Test binaries
+*.test
+coverage.out
+
+# IDE/editor
+.DS_Store
+.idea/
+.vscode/
+*.code-workspace
+
+# Local env files
+.env
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
